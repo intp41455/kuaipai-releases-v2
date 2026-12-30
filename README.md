@@ -5,7 +5,7 @@
 **贴一条同行爆款，拆出它为什么火；传上你的门店素材，一键做出能发的成片。**
 **装在自己的 Windows 电脑上跑，素材、成片、草稿全部留在店里。**
 
-[⬇️ 立即下载 Windows 安装包（最新版）](https://github.com/intp41455/kuaipai-releases-v2/releases/latest) · [查看版本与更新说明](https://github.com/intp41455/kuaipai-releases-v2/releases)
+🌐 **在线宣传页（国内可访问）**：<https://kuaipai-zhizao.pages.dev> ｜ [⬇️ 立即下载 Windows 安装包（最新版）](https://github.com/intp41455/kuaipai-releases-v2/releases/latest) · [查看版本与更新说明](https://github.com/intp41455/kuaipai-releases-v2/releases)
 
 适用系统：Windows 10 / 11（64 位） ｜ 当前版本：**v0.2.0** ｜ 安装包体积：约 1.26 GB（离线模型与浏览器内核全部内置）
 
